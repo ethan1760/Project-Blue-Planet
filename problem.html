@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Problem | Project Blue Planet</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .problem-hero {
+      min-height: 65vh;
+      background:
+        linear-gradient(rgba(2,20,42,.65),rgba(2,20,42,.85)),
+        url("https://images.unsplash.com/photo-1484291470158-b8f8d608850d?w=1800");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 100px 8%;
+    }
+    .problem-hero h1 {
+      font-size: clamp(2.5rem,6vw,5rem);
+      margin-bottom: 20px;
+    }
+    .problem-content {
+      max-width: 1150px;
+      margin: auto;
+      padding: 75px 25px;
+    }
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+    .problem-card {
+      background: #f2f8fb;
+      padding: 28px;
+      border-radius: 14px;
+      color: #102b45;
+    }
+    .problem-card h3 {
+      color: #087eaa;
+      margin-bottom: 12px;
+    }
+    .problem-card p {
+      line-height: 1.7;
+    }
+    .problem-section {
+      margin-bottom: 65px;
+    }
+    .problem-section h2 {
+      color: #087eaa;
+      font-size: 2rem;
+      margin-bottom: 18px;
+    }
+    .problem-section p {
+      line-height: 1.8;
+    }
+    .problem-cta {
+      background: #062b49;
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+    .problem-cta h2 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <a href="index.html" class="logo">PROJECT BLUE PLANET</a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation"
+      aria-expanded="false"
+      onclick="document.querySelector('.nav-links').classList.toggle('show'); this.setAttribute('aria-expanded', document.querySelector('.nav-links').classList.contains('show'))">
+      ☰
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="problem.html">The Problem</a></li>
+      <li><a href="wildlife.html">Wildlife</a></li>
+      <li><a href="ecosystems.html">Ecosystems</a></li>
+      <li><a href="solutions.html">Solutions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="impact.html">Our Impact</a></li>
+      <li><a href="take-action.html">Take Action</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="problem-hero">
+    <div>
+      <p>UNDERSTANDING THE CHALLENGE</p>
+      <h1>THE OCEAN IS IN TROUBLE.</h1>
+      <p>Our oceans support life on Earth. But pollution and human activities are putting these incredible ecosystems at risk.</p>
+    </div>
+  </section>
+
+  <section class="problem-content">
+
+    <div class="problem-section">
+      <h2>What Is the Problem?</h2>
+      <p>
+        Ocean pollution happens when harmful materials enter marine
+        environments. Plastic waste, chemicals, oil, and other pollutants
+        can damage ocean habitats and threaten marine wildlife.
+        Much of this pollution comes from activities on land.
+      </p>
+    </div>
+
+    <div class="problem-section">
+      <h2>Three Major Threats</h2>
+
+      <div class="problem-grid">
+
+        <article class="problem-card">
+          <h3>01. Plastic Pollution</h3>
+          <p>
+            Plastic bags, bottles, packaging, and other waste can
+            enter rivers and oceans. Larger plastics can break
+            into tiny particles called microplastics.
+          </p>
+        </article>
+
+        <article class="problem-card">
+          <h3>02. Chemical Pollution</h3>
+          <p>
+            Chemicals, fertilizers, and other contaminants can
+            enter waterways. Some can harm marine organisms
+            and disrupt ocean ecosystems.
+          </p>
+        </article>
+
+        <article class="problem-card">
+          <h3>03. Habitat Destruction</h3>
+          <p>
+            Human activities can damage coral reefs, seagrass
+            meadows, mangroves, and other important habitats
+            that marine life depends on.
+          </p>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="problem-section">
+      <h2>How Does It Affect Wildlife?</h2>
+      <p>
+        Marine animals can mistake plastic for food or become
+        tangled in discarded waste. Pollution can also affect
+        the habitats that provide food and shelter for countless
+        ocean species.
+      </p>
+    </div>
+
+    <div class="problem-section">
+      <h2>Why Should We Care?</h2>
+      <p>
+        Oceans help regulate Earth's climate, support biodiversity,
+        provide food, and contribute to the livelihoods of millions
+        of people. Protecting the ocean is important for both
+        marine life and our future.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="problem-cta">
+    <h2>THE FUTURE IS IN OUR HANDS.</h2>
+    <p>Learning about the problem is the first step toward creating change.</p>
+    <a href="take-action.html" class="btn-primary">Take Action</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Project Blue Planet</p>
+  <p>Protecting our oceans. Preserving our future.</p>
+  <a href="index.html">Back to Home</a>
+</footer>
+
+</body>
+</html>
