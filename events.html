@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Events | Project Blue Planet</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="events.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a href="index.html" class="logo">PROJECT BLUE PLANET</a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="problem.html">The Problem</a></li>
+      <li><a href="wildlife.html">Wildlife</a></li>
+      <li><a href="solutions.html">Solutions</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="impact.html">Our Impact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="events-hero">
+    <p class="eyebrow">TAKE ACTION TOGETHER</p>
+    <h1>Make a Difference.<br>Join the Movement.</h1>
+    <p>
+      Discover community events, organize cleanup projects,
+      and help protect the places we share.
+    </p>
+    <a href="#create-event" class="event-button">Create an Event</a>
+  </section>
+
+  <section class="events-section">
+    <h2>Community Events</h2>
+    <p>Find opportunities to make a positive difference.</p>
+
+    <div id="eventBoard" class="event-grid">
+      <div class="empty-events">
+        <h3>Our community is just getting started!</h3>
+        <p>Be one of the first to propose an event.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="create-event-section" id="create-event">
+    <div class="event-form-container">
+      <p class="eyebrow">START SOMETHING GOOD</p>
+      <h2>Create a Community Event</h2>
+      <p>
+        Have an idea for helping the environment?
+        Submit your event proposal below.
+      </p>
+
+      <form id="eventForm">
+
+        <label for="eventName">Event name</label>
+        <input id="eventName" type="text"
+          placeholder="Example: Neighborhood Cleanup"
+          maxlength="70" required>
+
+        <label for="eventDescription">What will people do?</label>
+        <textarea id="eventDescription"
+          placeholder="Describe your event..."
+          maxlength="500" required></textarea>
+
+        <label for="eventDate">Date</label>
+        <input id="eventDate" type="date" required>
+
+        <label for="eventTime">Start time</label>
+        <input id="eventTime" type="time" required>
+
+        <label for="locationType">Where will it take place?</label>
+        <select id="locationType" required>
+          <option value="">Choose a location type</option>
+          <option value="Neighborhood">
+            Locally in my neighborhood
+          </option>
+          <option value="Public location">
+            At a specific public location
+          </option>
+        </select>
+
+        <div id="specificLocationBox" hidden>
+          <label for="eventLocation">Public meeting location</label>
+          <input id="eventLocation" type="text"
+            placeholder="Example: Public park name"
+            maxlength="120">
+        </div>
+
+        <label for="eventCategory">Event category</label>
+        <select id="eventCategory" required>
+          <option value="">Choose a category</option>
+          <option value="Cleanup">Cleanup</option>
+          <option value="Education">Environmental education</option>
+          <option value="Wildlife">Wildlife protection</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label class="adult-check">
+          <input id="adultApproval" type="checkbox" required>
+          I understand that events must be reviewed and supervised
+          by a responsible adult before they can be published.
+        </label>
+
+        <button type="submit" class="event-button">
+          Submit Event Proposal
+        </button>
+
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="events-note">
+    <h2>Making a Difference Safely</h2>
+    <p>
+      All event proposals require adult review before publication.
+      Events should take place in public locations with responsible
+      adult supervision. Never include private home addresses,
+      personal phone numbers, or other private information.
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>PROJECT BLUE PLANET</p>
+  <p>Protecting our oceans. Preserving our future.</p>
+</footer>
+
+<script src="events.js"></script>
+
+</body>
+</html>
