@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project Blue Planet works to protect our oceans and preserve our future. Learn about ocean pollution and discover ways to take action.">
+  <title>Project Blue Planet | Protect Our Oceans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      PROJECT <span>BLUE PLANET</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="problem.html">The Problem</a>
+      <a href="wildlife.html">Wildlife</a>
+      <a href="ecosystems.html">Ecosystems</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="events.html">Events</a>
+      <a href="impact.html">Our Impact</a>
+      <a href="about.html">About Us</a>
+    </nav>
+
+    <a href="take-action.html" class="nav-button">Take Action</a>
+
+    <button class="menu-toggle" aria-label="Open navigation menu"
+      onclick="document.querySelector('.nav-links').classList.toggle('show')">
+      ☰
+    </button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">PROTECTING OUR PLANET</p>
+
+        <h1>OUR OCEANS<br>NEED US.</h1>
+
+        <p class="hero-subtitle">
+          Protecting our oceans. Preserving our future.
+        </p>
+
+        <p class="hero-description">
+          Our oceans are essential to life on Earth. But pollution,
+          plastic waste, and environmental damage threaten the
+          ecosystems that depend on them. It's time to make a difference.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="problem.html" class="button primary">EXPLORE THE PROBLEM</a>
+          <a href="take-action.html" class="button secondary">TAKE ACTION</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>ONE PLANET. ONE OCEAN. ONE FUTURE.</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </section>
+
+    <!-- MISSION -->
+    <section class="mission section-padding">
+      <p class="eyebrow blue">WHY WE EXIST</p>
+      <h2>THE FUTURE OF OUR OCEANS<br>IS IN OUR HANDS.</h2>
+
+      <p>
+        Project Blue Planet is dedicated to raising awareness about
+        ocean pollution, protecting marine wildlife, and inspiring
+        people to take action. Every action matters, and together
+        we can help create a cleaner, healthier planet.
+      </p>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+      <div class="stats-heading">
+        <p class="eyebrow">THE FACTS</p>
+        <h2>THE PROBLEM IS BIGGER<br>THAN YOU THINK.</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat">
+          <h3>8M+</h3>
+          <p>Metric tons of plastic enter the oceans each year (estimated).</p>
+        </div>
+
+        <div class="stat">
+          <h3>71%</h3>
+          <p>Of Earth's surface is covered by the ocean.</p>
+        </div>
+
+        <div class="stat">
+          <h3>100K+</h3>
+          <p>Marine mammals are estimated to be affected by plastic pollution each year.</p>
+        </div>
+      </div>
+
+      <p class="stats-note">
+        Figures are approximate and should be checked against current
+        scientific sources. Visit Research & Resources for more information.
+      </p>
+    </section>
+
+    <!-- EXPLORE -->
+    <section class="explore section-padding">
+      <p class="eyebrow blue">DISCOVER MORE</p>
+      <h2>UNDERSTAND WHAT<br>WE'RE PROTECTING.</h2>
+
+      <div class="feature-grid">
+
+        <a href="wildlife.html" class="feature-card wildlife-card">
+          <div class="feature-content">
+            <p>MARINE LIFE</p>
+            <h3>PROTECT OUR<br>WILDLIFE.</h3>
+            <span>Explore Wildlife →</span>
+          </div>
+        </a>
+
+        <a href="ecosystems.html" class="feature-card ecosystem-card">
+          <div class="feature-content">
+            <p>OCEAN ENVIRONMENTS</p>
+            <h3>PRESERVE OUR<br>ECOSYSTEMS.</h3>
+            <span>Explore Ecosystems →</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="final-cta">
+      <p class="eyebrow">THE FUTURE STARTS WITH US</p>
+      <h2>BE PART OF THE CHANGE.</h2>
+      <p>
+        Whether it's learning, spreading awareness, or joining a
+        community cleanup, every step makes a difference.
+      </p>
+      <a href="take-action.html" class="button primary">
+        GET INVOLVED
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="index.html" class="logo">
+      PROJECT <span>BLUE PLANET</span>
+    </a>
+
+    <p>Protecting our oceans. Preserving our future.</p>
+
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="events.html">Events</a>
+      <a href="research.html">Research & Resources</a>
+    </div>
+
+    <p class="copyright">
+      © 2026 Project Blue Planet. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
