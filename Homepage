@@ -11,7 +11,54 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+<!-- First Visit Welcome Questionnaire -->
+<div id="welcomePopup" class="welcome-overlay">
+  <div class="welcome-box">
+    <h2>Welcome to Project Blue Planet! 🌊</h2>
+    <p>Let's discover how you can help protect our oceans.</p>
 
+    <form id="welcomeForm">
+
+      <label>1. What interests you most?</label>
+      <select id="interest" required>
+        <option value="">Choose one...</option>
+        <option value="wildlife">Protecting ocean wildlife</option>
+        <option value="pollution">Learning about ocean pollution</option>
+        <option value="cleanups">Joining community cleanups</option>
+        <option value="solutions">Finding solutions to ocean problems</option>
+      </select>
+
+      <label>2. How much do you know about ocean pollution?</label>
+      <select id="knowledge" required>
+        <option value="">Choose one...</option>
+        <option value="beginner">I'm just getting started</option>
+        <option value="some">I know a little</option>
+        <option value="lots">I already know quite a bit</option>
+      </select>
+
+      <label>3. How would you like to make a difference?</label>
+      <select id="goal" required>
+        <option value="">Choose one...</option>
+        <option value="learn">Learn and spread awareness</option>
+        <option value="cleanup">Participate in cleanup events</option>
+        <option value="habits">Make environmentally friendly choices</option>
+        <option value="all">A little bit of everything</option>
+      </select>
+
+      <button type="submit" class="btn-primary">
+        Get My Results
+      </button>
+    </form>
+
+    <div id="personalFeedback" class="personal-feedback" hidden>
+      <h3>Your Ocean Protection Path 🌎</h3>
+      <p id="feedbackText"></p>
+      <button type="button" id="finishWelcome" class="btn-primary">
+        Explore the Website
+      </button>
+    </div>
+  </div>
+</div>
 <body>
 
   <!-- NAVIGATION -->
